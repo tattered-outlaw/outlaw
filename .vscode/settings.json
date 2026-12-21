@@ -1,0 +1,8 @@
+{
+  "files.autoSave": "afterDelay",
+  "workbench.editor.showTabs": "single",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.cppStandard": "c++20",
+  "cmake.configureOnOpen": true,
+  "cmake.buildDirectory": "${workspaceFolder}/build"
+}
